@@ -1,0 +1,14 @@
+def mutate_string(string, position, character):
+    return
+def mutate_string(string, position, character):
+    # 1. Convert string to a list
+    l = list(string)
+    # 2. Change character at the specified index
+    l[position] = character
+    # 3. Join the list back into a string and return it
+    return "".join(l)
+
+if __name__ == '__main__':
+    s = input()
+    i, c = input().split()
+    s_new = mutate_string(s, int(i), c)
